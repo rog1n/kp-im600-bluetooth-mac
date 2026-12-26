@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Ilustração: um MacBook envia uma etiqueta por Bluetooth para uma impressora térmica">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf2ff"/><stop offset="1" stop-color="#d5e3fb"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5160"/><stop offset="1" stop-color="#2a2f3a"/></linearGradient>
+<linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#697183"/><stop offset="1" stop-color="#4a5160"/></linearGradient>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<ellipse cx="290" cy="428" rx="240" ry="14" fill="#1f3a6b" opacity=".13"/>
+<ellipse cx="905" cy="428" rx="215" ry="14" fill="#1f3a6b" opacity=".13"/>
+<g>
+<rect x="110" y="140" width="360" height="238" rx="16" fill="#2a2f3a"/>
+<rect x="123" y="153" width="334" height="212" rx="6" fill="#fff"/>
+<rect x="123" y="153" width="334" height="30" rx="6" fill="#e6ebf4"/>
+<circle cx="141" cy="168" r="5" fill="#ff5f57"/><circle cx="159" cy="168" r="5" fill="#febc2e"/><circle cx="177" cy="168" r="5" fill="#28c840"/>
+<rect x="147" y="203" width="98" height="140" rx="4" fill="#fff" stroke="#b8c3d6" stroke-width="2"/>
+<rect x="159" y="217" width="62" height="8" rx="2" fill="#2a2f3a"/><rect x="159" y="233" width="46" height="6" rx="2" fill="#9aa6ba"/>
+<g transform="translate(159 264) scale(.49 1)" fill="#2a2f3a"><rect x="0" width="5" height="46"/><rect x="7" width="3" height="46"/><rect x="13" width="2" height="46"/><rect x="17" width="2" height="46"/><rect x="23" width="5" height="46"/><rect x="31" width="5" height="46"/><rect x="39" width="3" height="46"/><rect x="44" width="3" height="46"/><rect x="50" width="2" height="46"/><rect x="56" width="3" height="46"/><rect x="63" width="5" height="46"/><rect x="72" width="2" height="46"/><rect x="76" width="5" height="46"/><rect x="85" width="5" height="46"/><rect x="94" width="3" height="46"/><rect x="101" width="5" height="46"/><rect x="110" width="2" height="46"/><rect x="115" width="3" height="46"/><rect x="120" width="3" height="46"/><rect x="126" width="3" height="46"/><rect x="132" width="5" height="46"/><rect x="139" width="2" height="46"/><rect x="145" width="5" height="46"/></g>
+<rect x="269" y="205" width="164" height="26" rx="6" fill="#eef2f9"/><rect x="281" y="215" width="104" height="6" rx="3" fill="#7d8aa1"/>
+<rect x="269" y="241" width="164" height="26" rx="6" fill="#eef2f9"/><rect x="281" y="251" width="74" height="6" rx="3" fill="#7d8aa1"/>
+<rect x="343" y="311" width="90" height="32" rx="8" fill="#1f6feb"/>
+<text x="388" y="332" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Imprimir</text>
+<path d="M66 378H514L496 406Q493 412 484 412H96Q87 412 84 406Z" fill="#b9c2d0"/><path d="M250 378H330Q328 388 318 388H262Q252 388 250 378Z" fill="#94a0b3"/>
+</g>
+<g transform="translate(590 262)">
+<g fill="none" stroke="#1f6feb" stroke-width="7" stroke-linecap="round"><path d="M-62-26Q-76 0-62 26" opacity=".7"/><path d="M-84-42Q-106 0-84 42" opacity=".35"/><path d="M62-26Q76 0 62 26" opacity=".7"/><path d="M84-42Q106 0 84 42" opacity=".35"/></g>
+<rect x="-34" y="-50" width="68" height="100" rx="34" fill="#1f6feb"/>
+<path d="M-14-15L14 14L0 28V-28L14-14L-14 15" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g>
+<path d="M752 232Q752 164 820 164H990Q1058 164 1058 232V272H752Z" fill="url(#lid)"/>
+<path d="M790 200Q800 184 826 184H984" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+<rect x="726" y="248" width="358" height="172" rx="24" fill="url(#body)"/>
+<rect x="786" y="270" width="238" height="14" rx="7" fill="#12151b"/>
+<rect x="1042" y="304" width="16" height="16" rx="8" fill="#38d26b"/><rect x="1036" y="334" width="28" height="28" rx="14" fill="#697183"/>
+<path d="M804 277H1006V462Q1006 468 1000 468H810Q804 468 804 462Z" fill="#fff" stroke="#c4cddc" stroke-width="2"/>
+<rect x="804" y="277" width="202" height="9" fill="#12151b" opacity=".16"/>
+<text x="830" y="322" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1b1f27">ETIQUETA</text>
+<rect x="830" y="336" width="130" height="7" rx="3" fill="#8793a8"/><rect x="830" y="351" width="96" height="7" rx="3" fill="#8793a8"/>
+<g transform="translate(830 376)" fill="#1b1f27"><rect x="0" width="5" height="46"/><rect x="7" width="3" height="46"/><rect x="13" width="2" height="46"/><rect x="17" width="2" height="46"/><rect x="23" width="5" height="46"/><rect x="31" width="5" height="46"/><rect x="39" width="3" height="46"/><rect x="44" width="3" height="46"/><rect x="50" width="2" height="46"/><rect x="56" width="3" height="46"/><rect x="63" width="5" height="46"/><rect x="72" width="2" height="46"/><rect x="76" width="5" height="46"/><rect x="85" width="5" height="46"/><rect x="94" width="3" height="46"/><rect x="101" width="5" height="46"/><rect x="110" width="2" height="46"/><rect x="115" width="3" height="46"/><rect x="120" width="3" height="46"/><rect x="126" width="3" height="46"/><rect x="132" width="5" height="46"/><rect x="139" width="2" height="46"/><rect x="145" width="5" height="46"/></g>
+<rect x="830" y="434" width="100" height="7" rx="3" fill="#8793a8"/>
+</g>
+</svg>

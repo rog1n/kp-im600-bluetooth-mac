@@ -1,0 +1,127 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "KPIM600.PPD"
+*Manufacturer: "KP-IM600"
+*Product: "(KP-IM600)"
+*ModelName: "KP-IM600 Bluetooth"
+*ShortNickName: "KP-IM600 Bluetooth"
+*NickName: "KP-IM600 Bluetooth 1.0"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 1.1
+*cupsManualCopies: False
+*cupsSNMPSupplies: False
+*cupsFilter: "application/vnd.cups-raster 0 /Library/Printers/KPIM600/rastertokpim600"
+*MaxMediaWidth: "306"
+*MaxMediaHeight: "6480"
+*HWMargins: 0 0 0 0
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 36 306
+*ParamCustomPageSize Height: 2 points 24 6480
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*OpenUI *PageSize/Tamanho: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: w288h432
+*PageSize w288h432/100 x 150 mm (4 x 6 pol): "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*PageSize w288h288/100 x 100 mm (4 x 4 pol): "<</PageSize[288 288]/ImagingBBox null>>setpagedevice"
+*PageSize w144h288/50 x 100 mm (2 x 4 pol): "<</PageSize[144 288]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+*OpenUI *PageRegion/Tamanho: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: w288h432
+*PageRegion w288h432/100 x 150 mm (4 x 6 pol): "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*PageRegion w288h288/100 x 100 mm (4 x 4 pol): "<</PageSize[288 288]/ImagingBBox null>>setpagedevice"
+*PageRegion w144h288/50 x 100 mm (2 x 4 pol): "<</PageSize[144 288]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+*DefaultImageableArea: w288h432
+*ImageableArea w288h432/100 x 150 mm (4 x 6 pol): "0 0 288 432"
+*ImageableArea w288h288/100 x 100 mm (4 x 4 pol): "0 0 288 288"
+*ImageableArea w144h288/50 x 100 mm (2 x 4 pol): "0 0 144 288"
+*DefaultPaperDimension: w288h432
+*PaperDimension w288h432/100 x 150 mm (4 x 6 pol): "288 432"
+*PaperDimension w288h288/100 x 100 mm (4 x 4 pol): "288 288"
+*PaperDimension w144h288/50 x 100 mm (2 x 4 pol): "144 288"
+*OpenUI *Resolution/Resolucao: PickOne
+*OrderDependency: 20 AnySetup *Resolution
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]/cupsBitsPerColor 8/cupsColorSpace 3>>setpagedevice"
+*CloseUI: *Resolution
+*OpenGroup: Etiqueta/Etiqueta
+*OpenUI *PaperType/Tipo de papel: PickOne
+*OrderDependency: 100 AnySetup *PaperType
+*DefaultPaperType: Normal
+*PaperType Normal/Configuracao atual da impressora: ""
+*PaperType LabelGaps/Etiqueta com espaco: ""
+*PaperType LabelMark/Etiqueta com marca preta: ""
+*PaperType Continue/Papel continuo: ""
+*CloseUI: *PaperType
+*OpenUI *GapsHeight/Espaco entre etiquetas: PickOne
+*OrderDependency: 100 AnySetup *GapsHeight
+*DefaultGapsHeight: 3
+*GapsHeight 1/1 mm: ""
+*GapsHeight 2/2 mm: ""
+*GapsHeight 3/3 mm: ""
+*GapsHeight 4/4 mm: ""
+*GapsHeight 5/5 mm: ""
+*GapsHeight 6/6 mm: ""
+*GapsHeight 7/7 mm: ""
+*GapsHeight 8/8 mm: ""
+*GapsHeight 9/9 mm: ""
+*GapsHeight 10/10 mm: ""
+*CloseUI: *GapsHeight
+*OpenUI *Darkness/Escurecimento: PickOne
+*OrderDependency: 100 AnySetup *Darkness
+*DefaultDarkness: 8
+*Darkness 0/0: ""
+*Darkness 1/1: ""
+*Darkness 2/2: ""
+*Darkness 3/3: ""
+*Darkness 4/4: ""
+*Darkness 5/5: ""
+*Darkness 6/6: ""
+*Darkness 7/7: ""
+*Darkness 8/8: ""
+*Darkness 9/9: ""
+*Darkness 10/10: ""
+*Darkness 11/11: ""
+*Darkness 12/12: ""
+*Darkness 13/13: ""
+*Darkness 14/14: ""
+*Darkness 15/15: ""
+*CloseUI: *Darkness
+*OpenUI *PrintSpeed/Velocidade: PickOne
+*OrderDependency: 100 AnySetup *PrintSpeed
+*DefaultPrintSpeed: 6
+*PrintSpeed Normal/Configuracao atual da impressora: ""
+*PrintSpeed 2/2: ""
+*PrintSpeed 3/3: ""
+*PrintSpeed 4/4: ""
+*PrintSpeed 5/5: ""
+*PrintSpeed 6/6: ""
+*CloseUI: *PrintSpeed
+*OpenUI *HalftoneType/Tons de cinza: PickOne
+*OrderDependency: 100 AnySetup *HalftoneType
+*DefaultHalftoneType: None
+*HalftoneType None/Preto e branco (texto e codigos): ""
+*HalftoneType ErrorDiffusion/Pontilhado (fotos): ""
+*CloseUI: *HalftoneType
+*OpenUI *Origin/Orientacao: PickOne
+*OrderDependency: 100 AnySetup *Origin
+*DefaultOrigin: Default
+*Origin Default/Normal: ""
+*Origin Rotation180/Girar 180 graus: ""
+*CloseUI: *Origin
+*CloseGroup: Etiqueta
+*DefaultFont: Courier
+*Font Courier: Standard "(002.004S)" Standard ROM

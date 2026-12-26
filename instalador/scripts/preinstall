@@ -1,0 +1,5 @@
+#!/bin/sh
+# Para a versao anterior, se houver.
+U=$(/usr/bin/stat -f %u /dev/console)
+[ "$U" -gt 500 ] && /bin/launchctl bootout "gui/$U/local.kpim600.bluetooth" 2>/dev/null
+exit 0

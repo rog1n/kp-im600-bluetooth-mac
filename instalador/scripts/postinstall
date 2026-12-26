@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+/usr/sbin/lpadmin -p KP_IM600_Bluetooth -D "KP-IM600 Bluetooth" -E \
+  -v "socket://127.0.0.1:19600" \
+  -P "/Library/Printers/PPDs/Contents/Resources/KP-IM600-Bluetooth.ppd" \
+  -o printer-is-shared=false -o printer-error-policy=retry-job
+U=$(/usr/bin/stat -f %u /dev/console)
+if [ "$U" -gt 500 ]; then
+  /bin/launchctl bootstrap "gui/$U" /Library/LaunchAgents/local.kpim600.bluetooth.plist || echo "o app inicia no proximo login"
+fi
+exit 0
